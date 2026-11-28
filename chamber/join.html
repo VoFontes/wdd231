@@ -115,12 +115,13 @@
             <label for="organization-title">
                 Organizational Title
                 <input
-                    type="text"
-                    id="organization-title"
-                    name="organizationTitle"
-                    title="Enter your organizational title using at least seven letters, spaces, or hyphens"
-                    autocomplete="organization-title"
-                    pattern="[A-Za-z\s-]{7,}">
+                  type="text"
+                  id="organization-title"
+                  name="organizationTitle"
+                  title="Enter at least seven alphabetic characters. Only letters, spaces, and hyphens are allowed."
+                  autocomplete="organization-title"
+                  pattern="(?=(?:[A-Za-z -]*[A-Za-z]){7})[A-Za-z -]+"
+                >
             </label>
 
             <label for="email">
