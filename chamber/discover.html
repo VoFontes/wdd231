@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover the attractions, natural wonders, culture, and beautiful destinations of Sonora, Mexico. Explore the region with Sonora Chamber of Commerce.">
+
+    <meta name="author" content="Victor Omar Fontes Delgado">
+
+    <title>Discover Sonora | Sonora Chamber of Commerce</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Discover Sonora | Sonora Chamber of Commerce">
+    <meta property="og:description" content="Explore the attractions, culture, and natural beauty of Sonora, Mexico.">
+    <meta property="og:image" content="https://vofontes.github.io/wdd231/chamber/images/logo.png">
+    <meta property="og:url" content="https://vofontes.github.io/wdd231/chamber/discover.html">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/discover.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/discover.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+
+            <div class="logo">
+                <img src="images/logo.png" alt="Sonora Chamber of Commerce logo">
+
+                <div>
+                    <p class="site-name">Sonora</p>
+                    <p>Chamber of Commerce</p>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Button -->
+            <button id="menu-button"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav id="navigation">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="directory.html">Directory</a>
+                    </li>
+
+                    <li>
+                        <a href="join.html">Join</a>
+                    </li>
+
+                    <li>
+                        <a href="discover.html" class="active" aria-current="page">Discover</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="discover-intro">
+
+            <h1>Discover Sonora</h1>
+
+            <p>
+                Explore the beautiful destinations, cultural heritage,
+                and natural wonders of Sonora, Mexico.
+                Discover what makes our region a wonderful place
+                to live, visit, and do business.
+            </p>
+
+        </section>
+
+        <!-- VISITOR MESSAGE -->
+<div class="visitor-message" aria-live="polite">
+
+    <p id="visit-message"></p>
+
+</div>
+
+        <!-- DISCOVER CARDS -->
+        <section class="discover-section">
+
+            <h2>Places of Interest</h2>
+
+            <div id="discover-container" class="discover-grid">
+                <!-- Cards generated using JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="contact-info">
+                <h2>Sonora Chamber of Commerce</h2>
+
+                <p>Sonora, Mexico</p>
+                <p>Email: info@example.com</p>
+                <p>Phone: +52 662 000 0000</p>
+            </div>
+
+            <div class="development-info">
+
+                <p>
+                    &copy; <span id="current-year"></span>
+                    Sonora Chamber of Commerce
+                </p>
+
+                <p>Victor Omar Fontes Delgado</p>
+
+                <p>WDD 231 - Web Frontend Development I</p>
+
+                <p>
+                    Last Modification:
+                    <span id="last-modified"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
