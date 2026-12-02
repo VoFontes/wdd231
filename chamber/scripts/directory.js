@@ -6,13 +6,13 @@ const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector("#navigation");
 
 
-// FETCH MEMBERS DATA USING ASYNC/AWAIT
+// LOAD MEMBERS FROM JSON
 async function getMembers() {
     try {
         const response = await fetch("data/members.json");
 
         if (!response.ok) {
-            throw new Error("Unable to load members data.");
+            throw new Error("Unable to fetch members.");
         }
 
         const members = await response.json();
@@ -22,51 +22,37 @@ async function getMembers() {
     } catch (error) {
         console.error("Error loading members:", error);
 
-        if (membersContainer) {
-            membersContainer.textContent =
-                "Unable to load business directory.";
-        }
+        membersContainer.textContent = "Unable to load business directory.";
     }
 }
 
 
 // DISPLAY MEMBERS
 function displayMembers(members) {
-
-    if (!membersContainer) {
-        console.error("Members container was not found.");
-        return;
-    }
-
     membersContainer.innerHTML = "";
 
-    members.forEach((member) => {
-
+    members.forEach(member => {
         const card = document.createElement("article");
+
         card.classList.add("member-card");
 
         card.innerHTML = `
-            <img src="images/${member.image}"
-                 alt="${member.name} logo"
-                 loading="lazy">
+            <img
+                src="images/${member.image}"
+                alt="${member.name} logo"
+                width="150"
+                height="110"
+                loading="lazy"
+                decoding="async">
 
             <h3>${member.name}</h3>
-
             <p>${member.description}</p>
-
             <p><strong>Address:</strong> ${member.address}</p>
-
             <p><strong>Phone:</strong> ${member.phone}</p>
+            <p><strong>Membership:</strong> ${getMembership(member.membership)}</p>
 
-            <p>
-                <strong>Membership:</strong>
-                ${getMembership(member.membership)}
-            </p>
-
-            <a href="${member.website}"
-               target="_blank"
-               rel="noopener noreferrer">
-               Visit Website
+            <a href="${member.website}" target="_blank" rel="noopener noreferrer">
+                Visit Website
             </a>
         `;
 
@@ -77,48 +63,39 @@ function displayMembers(members) {
 
 // MEMBERSHIP LEVEL
 function getMembership(level) {
+    const memberships = {
+        3: "Gold",
+        2: "Silver"
+    };
 
-    if (level === 3) {
-        return "Gold";
-    }
-
-    if (level === 2) {
-        return "Silver";
-    }
-
-    return "Member";
+    return memberships[level] || "Member";
 }
 
 
-// GRID VIEW
-if (gridButton && listButton && membersContainer) {
+// GRID AND LIST VIEW
+if (membersContainer && gridButton && listButton) {
 
     gridButton.addEventListener("click", () => {
-
-        membersContainer.classList.remove("list-view");
         membersContainer.classList.add("grid-view");
+        membersContainer.classList.remove("list-view");
 
         gridButton.classList.add("active");
         listButton.classList.remove("active");
 
         gridButton.setAttribute("aria-pressed", "true");
         listButton.setAttribute("aria-pressed", "false");
-
     });
 
 
-    // LIST VIEW
     listButton.addEventListener("click", () => {
-
-        membersContainer.classList.remove("grid-view");
         membersContainer.classList.add("list-view");
+        membersContainer.classList.remove("grid-view");
 
         listButton.classList.add("active");
         gridButton.classList.remove("active");
 
         listButton.setAttribute("aria-pressed", "true");
         gridButton.setAttribute("aria-pressed", "false");
-
     });
 
 }
@@ -128,10 +105,7 @@ if (gridButton && listButton && membersContainer) {
 if (menuButton && navigation) {
 
     menuButton.addEventListener("click", () => {
-
-        navigation.classList.toggle("open");
-
-        const isOpen = navigation.classList.contains("open");
+        const isOpen = navigation.classList.toggle("open");
 
         menuButton.setAttribute("aria-expanded", isOpen);
 
@@ -139,27 +113,25 @@ if (menuButton && navigation) {
             "aria-label",
             isOpen ? "Close navigation menu" : "Open navigation menu"
         );
-
     });
 
 }
 
 
-// FOOTER: CURRENT YEAR
+// FOOTER
 const currentYear = document.querySelector("#current-year");
+const lastModified = document.querySelector("#last-modified");
 
 if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
 }
-
-
-// FOOTER: LAST MODIFICATION
-const lastModified = document.querySelector("#last-modified");
 
 if (lastModified) {
     lastModified.textContent = document.lastModified;
 }
 
 
-// INITIALIZE DIRECTORY
-getMembers();
+// LOAD DIRECTORY ONLY WHEN NEEDED
+if (membersContainer) {
+    getMembers();
+}

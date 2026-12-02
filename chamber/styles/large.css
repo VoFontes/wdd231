@@ -1,4 +1,4 @@
-/* LARGE SCREEN DESIGN */
+/* TABLET AND DESKTOP */
 
 @media screen and (min-width: 700px) {
 
@@ -33,13 +33,13 @@
         border-radius: 5px;
     }
 
-    /* MAIN */
+    /* MAIN CONTENT */
 
     main {
         padding: 2rem;
     }
 
-    /* GRID */
+    /* DIRECTORY */
 
     .grid-view {
         grid-template-columns: repeat(2, 1fr);
@@ -52,23 +52,8 @@
         grid-template-columns: 1fr 1fr;
         gap: 2rem;
     }
-}
 
-@media screen and (min-width: 1000px) {
-
-    .grid-view {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-}
-
-/* =================================
-   HOME PAGE - DESKTOP DESIGN
-================================= */
-
-@media screen and (min-width: 700px) {
-
-    /* HERO SECTION */
+    /* HOME PAGE */
 
     .hero {
         margin-bottom: 3rem;
@@ -99,14 +84,12 @@
         font-size: 1.1rem;
     }
 
-
-    /* CURRENT EVENTS */
+    /* EVENTS */
 
     .events-container {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
     }
-
 
     /* WEATHER */
 
@@ -119,7 +102,6 @@
     .forecast-section {
         padding: 1.5rem;
     }
-
 
     /* BUSINESS SPOTLIGHTS */
 
@@ -135,11 +117,17 @@
 }
 
 
-/* =================================
-   LARGE DESKTOP SCREENS
-================================= */
+/* LARGE DESKTOP SCREENS */
 
 @media screen and (min-width: 1000px) {
+
+    /* DIRECTORY */
+
+    .grid-view {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* HOME PAGE */
 
     .hero img {
         height: 500px;
@@ -149,16 +137,8 @@
         font-size: 3.2rem;
     }
 
-    /* BUSINESS SPOTLIGHTS */
-
     .spotlights-container {
         grid-template-columns: repeat(3, 1fr);
-    }
-
-    /* WEATHER */
-
-    .weather-container {
-        grid-template-columns: 1fr 1fr;
     }
 
 }

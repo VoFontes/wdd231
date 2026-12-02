@@ -219,6 +219,15 @@ footer p {
     margin: 0.4rem 0;
 }
 
+/* FOOTER */
+
+footer {
+    background-color: #123047;
+    color: white;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
 /* ==============================
    HOME PAGE - HERO SECTION
 ============================== */
@@ -409,3 +418,4 @@ footer p {
     font-size: 0.85rem;
     font-weight: bold;
 }
+
