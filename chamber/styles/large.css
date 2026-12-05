@@ -142,3 +142,41 @@
     }
 
 }
+
+/* SOCIAL MEDIA ICONS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.social-links a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    color: #ffffff;
+    background-color: #123047;
+    border-radius: 50%;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #E0A526;
+    transform: scale(1.15);
+}
+
+.social-links svg {
+    width: 23px;
+    height: 23px;
+    fill: currentColor;
+}
+
+.social-links a:focus-visible {
+    outline: 3px solid #E0A526;
+    outline-offset: 4px;
+}
