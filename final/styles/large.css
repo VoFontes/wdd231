@@ -1,0 +1,153 @@
+/* LARGE SCREEN DESIGN */
+
+@media screen and (min-width: 700px) {
+
+    /* HEADER */
+
+    .header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        border: none;
+        border-radius: 5px;
+        padding: 0.7rem 1rem;
+    }
+
+    /* HERO */
+
+    .hero {
+        padding: 6rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    /* INTRODUCTION */
+
+    .introduction {
+        padding: 4rem 2rem;
+    }
+
+    .introduction h2 {
+        font-size: 2rem;
+    }
+
+    /* FEATURES */
+
+    .features {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 3rem 2rem 5rem;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .feature-card {
+        padding: 2rem;
+    }
+
+    /* RESOURCE EXPLORER */
+
+    .resource-explorer {
+        padding: 3rem 2rem;
+    }
+
+    .resource-controls {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1.5rem;
+    }
+
+    /* RESOURCE CARDS */
+
+    #resources-container,
+    #favorites-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .resource-card {
+        padding: 2rem;
+    }
+
+    .resource-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .resource-actions button,
+    .resource-actions a {
+        flex: 1;
+    }
+
+    /* FORMS */
+
+    form {
+        padding: 2rem;
+    }
+
+    /* THANK YOU PAGE */
+
+    #submission-details {
+        padding: 2rem;
+    }
+
+    /* ATTRIBUTIONS */
+
+    .attributions-content {
+        padding: 2rem;
+    }
+
+    /* FOOTER */
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .footer-links {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+}
+
+/* EXTRA LARGE SCREENS */
+
+@media screen and (min-width: 1000px) {
+
+    #resources-container,
+    #favorites-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .resource-controls {
+        grid-template-columns: 3fr 1fr;
+    }
+
+}

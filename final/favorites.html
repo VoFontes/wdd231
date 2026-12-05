@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="View and manage your favorite programming and web development resources in Developer Hub.">
+
+    <meta name="author" content="Victor Omar Fontes Delgado">
+
+    <title>My Favorites | Developer Hub</title>
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/favorites.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span>Developer Hub</span>
+            </a>
+
+            <button id="menu-button" aria-label="Open navigation menu">
+                ☰
+            </button>
+
+            <nav id="navigation">
+    <a href="index.html">Home</a>
+    <a href="resources.html">Explore Resources</a>
+    <a href="favorites.html" class="active" aria-current="page">My Favorites</a>
+    <a href="attributions.html">Attributions</a>
+</nav>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="page-heading">
+            <h1>My Favorite Resources</h1>
+
+            <p>
+                Keep your most useful programming and web development
+                resources organized in one place.
+            </p>
+        </section>
+
+        <!-- FAVORITES SECTION -->
+        <section class="favorites-section">
+
+            <div class="section-header">
+                <h2>Saved Resources</h2>
+
+                <p>
+                    Total favorites:
+                    <span id="favorites-count">0</span>
+                </p>
+            </div>
+
+            <div id="favorites-container" class="resources-grid">
+
+                <!-- Favorite resources will be displayed here using JavaScript -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Developer Hub
+            </p>
+
+            <p>
+                Victor Omar Fontes Delgado
+            </p>
+
+            <p>
+                <a href="attributions.html">Attributions</a>
+            </p>
+
+            <p>
+                Last Modified:
+                <span id="last-modified"></span>
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

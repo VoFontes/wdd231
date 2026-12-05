@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "JavaScript",
+        "category": "Programming Languages",
+        "description": "A programming language used to create interactive and dynamic web applications.",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+        "level": "Beginner"
+    },
+    {
+        "id": 2,
+        "name": "Python",
+        "category": "Programming Languages",
+        "description": "A versatile programming language used for automation, web development, data science, and artificial intelligence.",
+        "url": "https://www.python.org/",
+        "level": "Beginner"
+    },
+    {
+        "id": 3,
+        "name": "HTML",
+        "category": "Programming Languages",
+        "description": "The standard markup language used to structure content on web pages.",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+        "level": "Beginner"
+    },
+    {
+        "id": 4,
+        "name": "CSS",
+        "category": "Programming Languages",
+        "description": "A stylesheet language used to design and style modern websites.",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+        "level": "Beginner"
+    },
+    {
+        "id": 5,
+        "name": "Java",
+        "category": "Programming Languages",
+        "description": "An object-oriented programming language used for enterprise applications and software development.",
+        "url": "https://dev.java/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 6,
+        "name": "Visual Studio Code",
+        "category": "Development Tools",
+        "description": "A lightweight source code editor with extensions, debugging, and integrated development tools.",
+        "url": "https://code.visualstudio.com/",
+        "level": "Beginner"
+    },
+    {
+        "id": 7,
+        "name": "Git",
+        "category": "Development Tools",
+        "description": "A distributed version control system used to track changes in source code.",
+        "url": "https://git-scm.com/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 8,
+        "name": "GitHub",
+        "category": "Development Tools",
+        "description": "A platform for hosting repositories, collaborating on projects, and managing software development.",
+        "url": "https://github.com/",
+        "level": "Beginner"
+    },
+    {
+        "id": 9,
+        "name": "Node.js",
+        "category": "Development Tools",
+        "description": "A JavaScript runtime environment that allows developers to run JavaScript outside the browser.",
+        "url": "https://nodejs.org/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 10,
+        "name": "Chrome DevTools",
+        "category": "Development Tools",
+        "description": "A collection of browser tools for inspecting, debugging, and improving web applications.",
+        "url": "https://developer.chrome.com/docs/devtools/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 11,
+        "name": "freeCodeCamp",
+        "category": "Learning Platforms",
+        "description": "A free educational platform offering interactive programming lessons and certifications.",
+        "url": "https://www.freecodecamp.org/",
+        "level": "Beginner"
+    },
+    {
+        "id": 12,
+        "name": "Codecademy",
+        "category": "Learning Platforms",
+        "description": "An online learning platform offering interactive courses in programming and technology.",
+        "url": "https://www.codecademy.com/",
+        "level": "Beginner"
+    },
+    {
+        "id": 13,
+        "name": "The Odin Project",
+        "category": "Learning Platforms",
+        "description": "A free open-source curriculum focused on teaching full-stack web development.",
+        "url": "https://www.theodinproject.com/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 14,
+        "name": "Coursera",
+        "category": "Learning Platforms",
+        "description": "An online education platform offering courses and professional certificates in technology.",
+        "url": "https://www.coursera.org/",
+        "level": "Beginner"
+    },
+    {
+        "id": 15,
+        "name": "W3Schools",
+        "category": "Learning Platforms",
+        "description": "An educational website providing tutorials and examples for popular web technologies.",
+        "url": "https://www.w3schools.com/",
+        "level": "Beginner"
+    },
+    {
+        "id": 16,
+        "name": "MDN Web Docs",
+        "category": "Documentation",
+        "description": "A comprehensive documentation resource covering HTML, CSS, JavaScript, and web APIs.",
+        "url": "https://developer.mozilla.org/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 17,
+        "name": "React Documentation",
+        "category": "Documentation",
+        "description": "Official documentation for React, a JavaScript library for building user interfaces.",
+        "url": "https://react.dev/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 18,
+        "name": "Python Documentation",
+        "category": "Documentation",
+        "description": "Official Python documentation containing tutorials, language references, and library information.",
+        "url": "https://docs.python.org/3/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 19,
+        "name": "GitHub Docs",
+        "category": "Documentation",
+        "description": "Official documentation explaining how to use GitHub features and development workflows.",
+        "url": "https://docs.github.com/",
+        "level": "Intermediate"
+    },
+    {
+        "id": 20,
+        "name": "Node.js Documentation",
+        "category": "Documentation",
+        "description": "Official documentation covering Node.js features, APIs, and development practices.",
+        "url": "https://nodejs.org/docs/latest/api/",
+        "level": "Intermediate"
+    }
+]
