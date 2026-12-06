@@ -5,73 +5,118 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- SEO -->
     <meta name="description"
-        content="View and manage your favorite programming and web development resources in Developer Hub.">
+        content="Save and organize your favorite programming resources, development tools, and learning platforms in Developer Hub.">
 
     <meta name="author" content="Victor Omar Fontes Delgado">
 
     <title>My Favorites | Developer Hub</title>
 
-    <link rel="icon" href="images/favicon.ico">
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="My Favorites | Developer Hub">
+    <meta property="og:description"
+        content="Keep your favorite programming resources organized and easily accessible with Developer Hub.">
+    <meta property="og:type" content="website">
+    <meta property="og:url"
+        content="https://vofontes.github.io/wdd231/final/favorites.html">
+    <meta property="og:image"
+        content="https://vofontes.github.io/wdd231/final/images/og-image.jpg">
 
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/large.css">
 
+    <!-- JAVASCRIPT -->
     <script type="module" src="scripts/main.js"></script>
     <script type="module" src="scripts/favorites.js"></script>
+
 </head>
 
 <body>
 
     <!-- HEADER -->
     <header>
+
         <div class="header-container">
 
             <a href="index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
                 <span>Developer Hub</span>
             </a>
 
-            <button id="menu-button" aria-label="Open navigation menu">
+            <button
+                id="menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation">
                 ☰
             </button>
 
+            <!-- NAVIGATION -->
             <nav id="navigation">
-    <a href="index.html">Home</a>
-    <a href="resources.html">Explore Resources</a>
-    <a href="favorites.html" class="active" aria-current="page">My Favorites</a>
-    <a href="attributions.html">Attributions</a>
-</nav>
+
+                <a href="index.html">Home</a>
+
+                <a href="resources.html">Explore Resources</a>
+
+                <a href="favorites.html"
+                    class="active"
+                    aria-current="page">
+                    My Favorites
+                </a>
+
+                <a href="attributions.html">Attributions</a>
+
+            </nav>
 
         </div>
+
     </header>
 
     <!-- MAIN CONTENT -->
     <main>
 
         <section class="page-heading">
+
             <h1>My Favorite Resources</h1>
 
             <p>
-                Keep your most useful programming and web development
-                resources organized in one place.
+                Keep your favorite programming resources,
+                development tools, and learning platforms
+                organized in one place.
             </p>
+
         </section>
 
         <!-- FAVORITES SECTION -->
         <section class="favorites-section">
 
             <div class="section-header">
+
                 <h2>Saved Resources</h2>
 
-                <p>
-                    Total favorites:
-                    <span id="favorites-count">0</span>
+                <p id="favorites-count" aria-live="polite">
+                    Loading favorites...
                 </p>
+
             </div>
 
             <div id="favorites-container" class="resources-grid">
 
-                <!-- Favorite resources will be displayed here using JavaScript -->
+                <!-- Favorite resources are generated with JavaScript -->
 
             </div>
 
@@ -81,27 +126,34 @@
 
     <!-- FOOTER -->
     <footer>
-        <div class="footer-container">
 
-            <p>
-                &copy; <span id="current-year"></span>
-                Developer Hub
-            </p>
+        <div class="footer-content">
 
-            <p>
-                Victor Omar Fontes Delgado
-            </p>
+            <div>
 
-            <p>
+                <h2>Developer Hub</h2>
+
+                <p>
+                    Learn, explore, and grow as a developer.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
                 <a href="attributions.html">Attributions</a>
-            </p>
 
-            <p>
-                Last Modified:
-                <span id="last-modified"></span>
-            </p>
+            </div>
 
         </div>
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Developer Hub | Victor Omar Fontes Delgado
+        </p>
+
+        <p id="last-modified"></p>
+
     </footer>
 
 </body>
